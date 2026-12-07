@@ -68,13 +68,15 @@
     <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" title="What's with the music videos in major releases blog posts?" />
   </a>
   <a href="https://bun.sh">
-    <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Bun_js_logo.png" title=".nuB" />
+    <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Bun_js_logo.png" title=".nuB (Stopped using due to intense amount of vibe-coding in the repository.)" />
   </a>
   <a href="https://deno.land">
     <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Deno_Logo_2024.svg" title="Originally used it due to the controversy of Bun being rewritten by an LLM, but due to the acquisition of Deno from Cloudflare putting an end to the development of the tool, I switched back to Bun." />
   </a>
+  <a href="https://pnpm.io/">
+    <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Pnpm_logo.svg" title="These days, a lot of JavaScript package managers are being heavily vibe-coded, with the most extreme example being Bun. I am against using software that have been vibe-coded, but if I had to pick the least terrible one, I'd pick pnpm, even though its creator started vibe-coding the entire package manager." />
+  </a>
 </div>
-
 
 ###
 
