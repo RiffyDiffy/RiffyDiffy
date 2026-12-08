@@ -61,9 +61,6 @@
   <a href="https://svelte.dev/">
     <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" title="I've got no hover jokes for this one." />
   </a>
-  <a href="https://processing.org">
-    <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Processing_2021_logo.svg" title="Coding is almost like an art form, and this emphasizes it." />
-  </a>
   <a href="https://getbootstrap.com">
     <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" title="What's with the music videos in major releases blog posts?" />
   </a>
